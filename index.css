@@ -1,0 +1,36 @@
+body{
+  margin: 0;
+ height: 100vh;
+ background:linear-gradient(180deg,blue,orange);
+}
+
+.card-div{
+  background-color: rgb(14, 107, 183);
+  height: 340px;
+  width: 650px;
+  display: flex;
+  align-items: center;
+ gap: 40px;
+ border-bottom: 5px solid  #6d5fa5;
+ margin: 50px auto ;
+ 
+ font-family: verdana,sans-serif;
+box-shadow: 10px 10px 10px black;
+}
+.wrapper-img{
+  height: 250px;
+  width: 250px;
+  margin-left: auto;
+}
+.profile-img{
+  height: 250px;
+  width: 250px;
+}
+.infowrapper-div {
+  margin-right: auto;
+  text-align: center;
+}
+
+.infowrapper-div h2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
